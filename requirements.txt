@@ -1,0 +1,9 @@
+streamlit
+crewai
+crewai-tools
+litellm
+google-genai
+langchain-google-genai
+langchain_community
+duckduckgo-search
+python-dotenv
